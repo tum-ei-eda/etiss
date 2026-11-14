@@ -1,0 +1,10 @@
+{
+  "architecture": "RV64IMACFD",
+  "cdsl": "0b192c46db25b93b04a5d8a5b007dfc0b96f0bc2",
+  "etiss": "44a8dd3035324d2fe3cd65c6b878cb84404df25b",
+  "fill_mode": "auto",
+  "gdb_xml_descr": "RV32IMACFD:../etiss/ArchImpl/RV32IMACFD/xml/target.xml,RV64IMACFD:../etiss/ArchImpl/RV64IMACFD/xml/target.xml",
+  "m2isar": "cfb6afadd05c5876fea78bd176d3901148b30947",
+  "rv_base": "c92a6dfcd54880269a97a4e4642afe38f1ecd745",
+  "top_sha256": "e3584778f27f7bbe3965f6f0f60d48a6befae658db9d807225bac30412c4471d"
+}
